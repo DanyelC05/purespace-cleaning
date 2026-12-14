@@ -152,6 +152,11 @@ button { color: inherit; }
 .form-footer { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 18px; }
 .form-footer > p { max-width: 150px; margin: 0; color: #858b82; font-size: 9px; line-height: 1.6; }
 .form-footer .button { min-height: 45px; gap: 17px; padding: 0 14px; font-size: 9px; cursor: pointer; }
+.form-footer .button:disabled { cursor: wait; opacity: .78; }
+.form-feedback { margin: 15px 0 0; font-size: 11px; line-height: 1.65; }
+.form-feedback-error { color: #ad5348; }
+.form-spinner { width: 14px; height: 14px; border: 1.5px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: form-spinner-rotate .8s linear infinite; }
+@keyframes form-spinner-rotate { to { transform: rotate(360deg); } }
 .form-note { margin: 14px 0 0; color: #969d94; font-size: 8px; }
 .form-success { min-height: 345px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
 .success-icon { width: 42px; height: 42px; margin-bottom: 21px; display: grid; place-items: center; border-radius: 50%; background: #e6eadf; color: #45634b; }
